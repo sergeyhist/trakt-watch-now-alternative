@@ -1,4 +1,18 @@
 ## Watch Now Alternative
+
+> [!IMPORTANT]
+> **There is a new, improved version of this script.** It is
+> [WNA-Next (Trakt Watch Now Alternative - Next)](https://github.com/MoonCellar-Team/mooncellar-userscripts/blob/main/scripts/wna-next/README.md),
+> a rewrite by the MoonCellar team. The author of this script is part of that
+> team as well, so the new version is a continuation of this work by the same
+> people — not a fork by strangers. It is installed as the **WNA-Next**
+> userscript; this repository stays as it is.
+>
+> **A fair warning: the new version is vibe-coded.** It was written mostly by
+> AI agents under human review. That made it move fast, but it can have rough
+> edges and bugs the original never had — treat it as a beta, not as a polished
+> replacement.
+
 ### About
 It's just a bunch of search links with flexible options.   
 ### Features
